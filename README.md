@@ -1,4 +1,12 @@
-## Hi there 👋
+# Hi there 👋
+
+## Quick reroute notice
+
+Since GitHub/Microsoft are now clear and explicit in their T&C about scraping all data on Github (public and private) for the purpose of training LLMs (especially without opt-outs and especially on private repositories), I maintain my Git work on my personal website [here](https://git.shikharraje.page/). It's a self-hosted [Forgejo](https://forgejo.org/) instance with sufficient capabilities to serve as a swap-in alternative for GitHub (including features like [Runners](https://forgejo.org/docs/next/admin/actions/runner-installation/) and Issues).
+
+The website itself is hosted behind [CloudFlare](https://blog.cloudflare.com/declaring-your-aindependence-block-ai-bots-scrapers-and-crawlers-with-a-single-click/), which (even in its awesome free tier!) does its best to [block](https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/) bots/scrapers.
+
+The Git website itself is pretty sparse, for now, but I hope to grow it soon! 
 
 <!--
 **shikharraje/shikharraje** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
